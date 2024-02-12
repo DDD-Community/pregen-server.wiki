@@ -5,7 +5,7 @@
 
 ### Message Structure
 ```
-type: Subject
+type: Subject (#Issue)
 
 body
 
@@ -27,6 +27,10 @@ footer
 - 마침표로 끝나지 않아야 함
 - 명령조를 사용하여 commit이 **지금 한 일**에 대해 설명
   - For example, use change; not changed or changes.
+
+### Issue
+- Subject 뒤에 (#8) 형태로 이슈 번호 부착
+- github 내에서 이슈를 쉽게 열어볼 수 있도록 커스터마이징
 
 ### (Optional) Body
 - 커밋에 자세한 설명과 맥락이 필요할 때 사용
